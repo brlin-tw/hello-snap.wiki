@@ -1,5 +1,5 @@
 ## Maintainence Links ##
-* [ ] [Snapcraft Forums](https://forum.snapcraft.io)
+* [x] [Snapcraft Forums](https://forum.snapcraft.io/t/gnu-hello-again-for-snapcrafters/8450)
 * [ ] [PTT #Linux](http://term.ptt.cc)
 * [ ] [Ubuntu Forums](https://ubuntuforums.org)
 * [ ] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant)
