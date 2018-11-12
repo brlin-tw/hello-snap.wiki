@@ -8,9 +8,10 @@
 ## English ##
 After weeks of development and testing, I am thrilled to announce that the unofficial packaging work of the GNU Hello has finally reached its end.
 
-<https://snapcraft.io/hello-snapcrafters>
+<https://snapcraft.io/hello-snapcrafters>  
+![Screenshot](https://snapforum.s3.amazonaws.com/original/2X/e/ea50f2037d9426c8248a715860d495f9c70a1784.png)
 
-GNU Hello is a program that produces a familiar, friendly greeting developed by Mike Haertel, David MacKenzie, Jan Brittenson, Charles Hannum, Roland McGrath, Noah Friedman, Karl Eichwalder, Karl Berry, and The King et. al., it is served as a model for [GNU coding standards](https://www.gnu.org/prep/standards/) and [GNU maintainer practices](https://www.gnu.org/prep/maintain/).
+GNU Hello is a program that produces a familiar, friendly greeting developed by Mike Haertel et. al., it is served as a model for [GNU coding standards](https://www.gnu.org/prep/standards/) and [GNU maintainer practices](https://www.gnu.org/prep/maintain/).
 
 The main motivation of snapping GNU Hello regardless of the existence of the `hello` snap is that it [has broken I18N support(no localized message in other locales), and the corresponding source isn't open for contribution AFAICT](https://forum.snapcraft.io/t/gnu-hello-no-localization-wheres-the-source/7221).  It is based on the [create your first snap](https://tutorials.ubuntu.com/tutorial/create-your-first-snap) Ubuntu tutorial, with the following additional contents:
 
@@ -26,7 +27,7 @@ The intended upstream of the snap is the Snapcrafters organization, to be served
 # Install the snap package #
 sudo snap install hello-snapcrafters
 
-# Run the application
+# Run the application #
 hello-snapcrafters
 
 ```
@@ -52,7 +53,7 @@ or create a new topic under `snap` category in the Snapcraft Forums
 
 <https://snapcraft.io/hello-snapcrafters>
 
-[Project]是一個由[Lead Developer]等人所開發的[Project Summary]，[insert introduction here]。
+GNU Hello是一個由Mike Haertel等人所開發的[Project Summary]，[insert introduction here]。
 
 [Motivation of snapping the application]。[Additional information about the snap]。
 
