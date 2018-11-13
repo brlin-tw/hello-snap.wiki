@@ -2,7 +2,7 @@
 * [x] [Snapcraft Forums](https://forum.snapcraft.io/t/gnu-hello-again-for-snapcrafters/8450)
 * [ ] [PTT #Linux](http://term.ptt.cc)
 * [ ] [Ubuntu Forums](https://ubuntuforums.org)
-* [ ] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant)
+* [x] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant/permalink/2327597397295569/)
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
